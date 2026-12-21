@@ -8,7 +8,7 @@ You do not need to install the rack. Quit your DAW, copy the bundles to
 
 ## Build from source
 
-The implementation lives in [In The Box](https://github.com/Mirror-Prismals/In-The-Box/tree/57efa0086a12dfa9832fbd6ca86518d56037cc93).
+The implementation lives in [In The Box](https://github.com/Mirror-Prismals/In-The-Box/tree/b591400837b600339c0036b236d5883c83873900).
 This release pins the same editor and audio code as the rack. Submit changes upstream.
 The source includes license terms and third-party notices in that checkout.
 GitHub's automatic ZIP omits submodules. Use the complete source link in the release or clone recursively.
