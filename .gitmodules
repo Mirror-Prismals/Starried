@@ -1,0 +1,3 @@
+[submodule "In-The-Box"]
+	path = In-The-Box
+	url = https://github.com/Mirror-Prismals/In-The-Box.git
